@@ -1,1 +1,1 @@
-Aquesta pràctica hem après a crear un espai de treball a GitHub
+Aquesta pràctica hem après a crear projecte a GitHub i a com descarregar, configurar i utilitzar aquest espai de treball.
