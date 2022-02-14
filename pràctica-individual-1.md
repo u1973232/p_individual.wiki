@@ -1,0 +1,1 @@
+Aquesta pràctica hem après a crear un espai de treball a GitHub
