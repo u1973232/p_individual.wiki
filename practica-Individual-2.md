@@ -1,0 +1,6 @@
+En aquesta pràctica hem començat a modificar gracies al CSS la pagina web. Hem creat amb HTML un menu que ens permetra accedir de forma rapida a les diferents pràctiques i hem donat estil en aquestes. Finalment hem creat un token d'acces personal per poder entrar al GitHub sense haber de entrar usuari i contrasenya.
+Per crear aquest token primer hem verificat el correu. Posteriorment s'accedeix a les opcions de desenvolupador i creas un token nou. Li apliques els permisos que vulguis que tingui la persona qui usi aquell token i, un cop finalitzar, el creas. A continuacio s'ha generat una linia de text que s'ha guardat en un bloc de notes que posteriorment s'ha introduit en una carpeta dins el bas de l'UdG.
+
+No he trobat en general cap problema greu. Si que durant la practica he trobat obstacles he anat tinguent dificultats pero que amb el temps i intentar-ho han acabat sortint.
+
+La practica ha estat bé per tornar a introduir conceptes de css i html ja molt oblidats. També per continuar familiaritzant-nos amb tots aquests codis nous i preparar el terreny per començar a treballar amb el joc web Memory
