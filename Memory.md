@@ -1,0 +1,9 @@
+En la primera tasca s'han modificat diferents noms de classes i id de la part de HTML per tal de, a posteriori, donar-li estil amb CSS. Hem hem creat estils pels diferents botons, aixi com un fons i un titol animat.
+
+El la segona tasca era crear el menu amb les diferents opcions indicades a la issue corresponent. S'han creat totes de forma correcte on totes elles tenen el mateix estil donat pel codi CSS.
+
+La tercera tasca ha modificat una part del codi de JavaScript. En primer lloc s'han afegit diferents textos que indiquen tant el nom del jugador que esta jugant la partida com els punts actuals que li queden. Aquest es van actualitzant a mesura que juga. Tambe a la part inferior podem veure dos textos separats. Un d'ells es el que correspont el boto per guardar la partida i l'altre el que permet tornar al menu principal. Tot aixo s'ha conectat amb les diferents opcions del menu principal que ho requereixen.
+
+En la quarta tasca modificant el codi de JavaScript del joc hem aconseguit que cada cop que s'inicii una partida les cartes es coloquin de manera aleatoria sobre el tauler. Aixo ho aconseguim usants arrais per guardar les diferents cartes i nombres aleatories per ordanarles cada cop de manera diferent.
+
+En el cinquè aprartat, juntament amb el sise i el sete no he aconseguit ferlos. Tampoc he sabut com fer funcionar el guardat del joc ja que no entenia com s'havia de modificar per tal que funciones amb Phaser.io. Mha costat molt entendre com funciona Phaser.io i mha resultat molt complicat de realcionar amb els altres llenguatges (HTML, CSS, JV). Sobretot aquest últim que ja de per si em feia falta mes temps que els altres per entendrel, amb l'afegit de Phaser.io m'ha fet liar bastant. Tot i aixi considero que son llenguatges utils i practics per aprendre diferents maneres de realitzar un videojoc.
